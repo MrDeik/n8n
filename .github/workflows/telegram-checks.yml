@@ -6,7 +6,7 @@ on:
 permissions: {}
 
 env:
-  COMMIT: 6081ff70487f5ea36ddcdbf7cdd5ef01ddfb1b36
+  COMMIT: e0cdef446b0ac50e24a6f7f1143ed5567dc25812
 
 jobs:
   telegram:
